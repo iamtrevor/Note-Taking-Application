@@ -1,5 +1,5 @@
 import {Route, Routes} from "react-router";
-import HomePage from "./pages/HomePage";
+import HomePage from "./Pages/HomePage.jsx";
 import CreatePage from "./Pages/CreatePage.jsx";
 import NoteDetailPage from "./Pages/NoteDetailPage.jsx";
 import toast from "react-hot-toast";
