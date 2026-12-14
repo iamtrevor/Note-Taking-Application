@@ -1,10 +1,24 @@
 {
-  "name": "Note Taking Application",
+  "name": "note-taking-application",
   "version": "1.0.0",
   "description": "",
   "main": "Backend/src/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "npm install --prefix Backend && npm install --prefix Frontend && npm run build --prefix Frontend",
+    "prestart": "npm run build --prefix Frontend",
+    "start": "NODE_ENV=production npm run start --prefix Backend"
   },
-  "private": true
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamtrevor/Note-Taking-Application.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/iamtrevor/Note-Taking-Application/issues"
+  },
+  "homepage": "https://github.com/iamtrevor/Note-Taking-Application#readme"
 }
